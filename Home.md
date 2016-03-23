@@ -1,4 +1,4 @@
-# Nombre de la empresa:# 
+# Nombre de la empresa:
 
 ## Integrantes:
 Céspedes Brian
