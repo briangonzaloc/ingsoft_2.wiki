@@ -1,8 +1,8 @@
 # Nombre de la empresa:
 
 ## Integrantes:
-Céspedes Brian
-Gomez Pablo
+Céspedes Brian- 
+Gomez Pablo- 
 Fortes Augusto
 
 ## Descripción del proyecto:
