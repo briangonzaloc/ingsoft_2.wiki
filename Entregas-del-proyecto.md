@@ -3,3 +3,7 @@ Primera entrega 6/04/16
 [Entrevista2] (https://github.com/briangonzaloc/ingsoft_2/blob/master/Entrega1/Entrevista2.docx).                                 
 [Cuestionario] (https://github.com/briangonzaloc/ingsoft_2/blob/master/Entrega1/CUESTIONARIO%20WORD.docx).                        
 [SRS] (https://github.com/briangonzaloc/ingsoft_2/blob/master/Entrega1/SRS-std%28830%29.doc).
+
+Segunda entrega 20/04/16
+[Diseño de datos] (https://github.com/briangonzaloc/ingsoft_2/blob/master/Entrega2/Disen%CC%83o%20de%20datos.doc)
+[Foto BBDD] (https://github.com/briangonzaloc/ingsoft_2/blob/master/Entrega2/bbdd_couchInn.png)
