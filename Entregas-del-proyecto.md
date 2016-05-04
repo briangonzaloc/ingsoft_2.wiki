@@ -7,3 +7,6 @@ Primera entrega 6/04/16
 Segunda entrega 20/04/16                
 [Diseño de datos] (https://github.com/briangonzaloc/ingsoft_2/blob/master/Entrega2/Disen%CC%83o%20de%20datos.doc)              
 [Foto BBDD] (https://github.com/briangonzaloc/ingsoft_2/blob/master/Entrega2/bbdd_couchInn.png)
+
+Tercera entrega 4/05/16
+[PGP] (https://github.com/briangonzaloc/ingsoft_2/blob/master/Entrega%203/PGP-2016.doc)
