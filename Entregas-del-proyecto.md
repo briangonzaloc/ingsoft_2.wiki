@@ -12,5 +12,5 @@ Tercera entrega 4/05/16
 [PGP] (https://github.com/briangonzaloc/ingsoft_2/blob/master/Entrega%203/PGP-2016.doc)
 
 Cuarta entrega 18/05/16                     
-[Diseño de interfaz]  (https://github.com/briangonzaloc/ingsoft_2/blob/master/Entrega4/Diseno%20de%20Interfaces.docx)
+[Diseño de interfaz]  (https://github.com/briangonzaloc/ingsoft_2/blob/master/Entrega4/Diseno%20de%20Interfaces.docx)                
 [Riesgos]  (https://github.com/briangonzaloc/ingsoft_2/blob/master/Entrega4/Riesgos.docx)
